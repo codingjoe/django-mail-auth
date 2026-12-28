@@ -56,7 +56,7 @@ class SmsLoginForm(BaseLoginForm):
         )
 ```
 
-To add the new login form, simply add a new login view to your URL
+To add the new login form, add a new login view to your URL
 configuration with the custom form:
 
 ```python
@@ -104,7 +104,7 @@ class Meta(AbstractEmailUser.Meta):
 ```
 
 > [!NOTE]
-> Do not forget to adjust your `AUTH_USER_MODEL` to correct `app_label.ModelName`.
+> Do not forget to set your `AUTH_USER_MODEL` to the matching `app_label.ModelName`.
 
 ### API documentation
 
