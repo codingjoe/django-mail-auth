@@ -2,7 +2,7 @@
 
 ## Custom login message (like SMS)
 
-Django Mail Auth can be easily extended. Besides template adaptations it
+You can extend Django Mail Auth. Besides template adaptations it
 is possible to send different messages like SMS. To make those changes,
 you will need to write a custom login form.
 
