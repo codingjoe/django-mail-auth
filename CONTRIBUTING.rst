@@ -2,7 +2,7 @@
 Contributing
 ============
 
-To install the development requirements simply run::
+To install the development requirements, run::
 
     python -m pip install -e '.[test]'
 

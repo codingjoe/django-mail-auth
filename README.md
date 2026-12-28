@@ -97,7 +97,7 @@ AUTHENTICATION_BACKENDS = (
 ```
 
 Django's `ModelBackend` is only needed, if you still want to support
-password based authentication. If you don't, simply remove it from the
+password based authentication. If you don't, remove it from the
 list.
 
 Last but not least, go to your URL root configuration `urls.py` and add
