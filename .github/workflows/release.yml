@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - run: sudo apt-get update && sudo apt-get install -y gettext
-      - uses: astral-sh/setup-uv@v7.6.0
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv run mkdocs gh-deploy --force
   pypi-build:
     runs-on: ubuntu-latest
